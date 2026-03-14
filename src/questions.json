@@ -1,0 +1,93 @@
+[
+  {
+    "question": "What is the capital of India?",
+    "options": {
+      "A": "Mumbai",
+      "B": "Delhi",
+      "C": "Kolkata",
+      "D": "Chennai"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": {
+      "A": "Earth",
+      "B": "Mars",
+      "C": "Jupiter",
+      "D": "Saturn"
+    },
+    "correct_answer": "B"
+  },
+  {
+
+  "question": "Which is the largest planet in the Solar System?",
+  "options": {
+    "A": "Earth",
+    "B": "Mars",
+    "C": "Jupiter",
+    "D": "Saturn"
+  },
+  "correct_answer": "C"
+},
+{
+  "question": "Which language is primarily used for backend development with Node.js?",
+  "options": {
+    "A": "Java",
+    "B": "Python",
+    "C": "JavaScript",
+    "D": "C++"
+  },
+  "correct_answer": "C"
+},
+{
+  "question": "Which ocean is the largest in the world?",
+  "options": {
+    "A": "Atlantic Ocean",
+    "B": "Indian Ocean",
+    "C": "Pacific Ocean",
+    "D": "Arctic Ocean"
+  },
+  "correct_answer": "C"
+},
+{
+  "question": "Who invented the telephone?",
+  "options": {
+    "A": "Thomas Edison",
+    "B": "Alexander Graham Bell",
+    "C": "Nikola Tesla",
+    "D": "Albert Einstein"
+  },
+  "correct_answer": "B"
+},
+{
+  "question": "Which country hosted the 2016 Summer Olympics?",
+  "options": {
+    "A": "China",
+    "B": "Brazil",
+    "C": "UK",
+    "D": "Japan"
+  },
+  "correct_answer": "B"
+},
+{
+  "question": "What does CPU stand for?",
+  "options": {
+    "A": "Central Processing Unit",
+    "B": "Computer Personal Unit",
+    "C": "Central Program Utility",
+    "D": "Control Processing Unit"
+  },
+  "correct_answer": "A"
+},
+{
+  "question": "Which gas do plants absorb from the atmosphere?",
+  "options": {
+    "A": "Oxygen",
+    "B": "Nitrogen",
+    "C": "Carbon Dioxide",
+    "D": "Hydrogen"
+  },
+  "correct_answer": "C"
+}
+]
